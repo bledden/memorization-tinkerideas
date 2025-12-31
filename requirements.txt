@@ -1,0 +1,16 @@
+# Memorization Study - Requirements
+# Research: How efficiently do different learning methods memorize data?
+
+# Core ML
+torch>=2.4.0
+numpy>=1.24.0
+
+# Analysis
+scipy>=1.11.0
+matplotlib>=3.7.0
+
+# Utilities
+tqdm>=4.65.0
+
+# Experiment tracking (optional)
+wandb>=0.15.0
